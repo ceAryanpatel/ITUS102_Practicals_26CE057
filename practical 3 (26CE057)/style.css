@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f0f4fa; color: #202b3c; }
+header { background: #123d70; color: white; text-align: center; padding: 22px; }
+main { max-width: 900px; margin: 25px auto; padding: 0 15px; }
+.box { background: white; padding: 20px; margin-bottom: 18px; border-radius: 8px; box-shadow: 0 2px 7px #ccd3dd; }
+label { display: block; margin-top: 10px; }
+input { display: block; width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #aab7c7; border-radius: 5px; }
+button { margin-top: 15px; padding: 10px 16px; background: #1768b5; color: white; border: 0; border-radius: 5px; cursor: pointer; }
+button:hover { background: #0d4c8b; }
+#loanResult, #emiResult { font-weight: bold; color: #174b2d; }
+table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+td, th { border: 1px solid #b9c5d2; padding: 8px; text-align: left; }
+@media (max-width: 600px) { main { margin-top: 12px; } }

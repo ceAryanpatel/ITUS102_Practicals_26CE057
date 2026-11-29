@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Bank Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Secure Bank</h1><p>Simple Banking Calculator</p></header>
+    <main>
+        <section class="box">
+            <h2>Loan Eligibility</h2>
+            <label>Monthly Income (₹)</label>
+            <input type="number" id="income" placeholder="Example: 30000">
+            <label>Monthly EMI (₹)</label>
+            <input type="number" id="emi" placeholder="Example: 5000">
+            <button onclick="checkLoan()">Check Eligibility</button>
+            <p id="loanResult"></p>
+        </section>
+
+        <section class="box">
+            <h2>EMI Calculator</h2>
+            <label>Loan Amount (₹)</label>
+            <input type="number" id="amount" value="100000">
+            <label>Annual Interest Rate (%)</label>
+            <input type="number" id="rate" value="8">
+            <label>Time (years)</label>
+            <input type="number" id="time" value="2">
+            <button onclick="calculateEMI()">Calculate EMI</button>
+            <p id="emiResult"></p>
+        </section>
+
+        <section class="box">
+            <h2>Interest Table</h2>
+            <button onclick="showTable()">Show Simple Interest for 1 to 5 Years</button>
+            <div id="tableResult"></div>
+        </section>
+
+        <section class="box">
+            <h2>Bank Service Menu</h2>
+            <select id="service">
+                <option value="balance">Check Balance</option>
+                <option value="deposit">Deposit</option>
+                <option value="withdraw">Withdraw</option>
+            </select>
+            <button onclick="showService()">Show Service</button>
+            <p id="serviceResult"></p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

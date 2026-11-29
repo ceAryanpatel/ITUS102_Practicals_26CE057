@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityCare Patient Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>CityCare Hospital</h1><p>New Patient Registration</p></header>
+    <main class="form-box">
+        <form id="patientForm" novalidate>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter full name" maxlength="40" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="name@example.com" required>
+
+            <label for="mobile">Mobile Number</label>
+            <input type="tel" id="mobile" placeholder="10 digit mobile number" maxlength="10" required>
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" required>
+
+            <label for="gender">Gender</label>
+            <select id="gender" required>
+                <option value="">Select gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label for="password">Create Password</label>
+            <input type="password" id="password" placeholder="At least 8 characters" required>
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Re-enter password" required>
+
+            <label><input type="checkbox" id="agree"> I agree to the information provided.</label>
+            <button type="submit">Register Patient</button>
+            <p id="formMessage"></p>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

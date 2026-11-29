@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #edf5f8; color: #263746; }
+header { background: #147b82; color: white; text-align: center; padding: 20px; }
+.form-box { max-width: 600px; margin: 25px auto; padding: 22px; background: white; border-radius: 9px; box-shadow: 0 2px 8px #ccd8dd; }
+label { display: block; margin-top: 13px; font-weight: bold; }
+input:not([type="checkbox"]), select { width: 100%; padding: 11px; margin-top: 6px; border: 1px solid #aebdc5; border-radius: 5px; }
+input[type="checkbox"] { margin-top: 15px; }
+button { margin-top: 18px; padding: 11px 18px; border: 0; border-radius: 5px; background: #147b82; color: white; cursor: pointer; }
+#formMessage { font-weight: bold; }
+@media (max-width: 650px) { .form-box { margin: 12px; padding: 16px; } }

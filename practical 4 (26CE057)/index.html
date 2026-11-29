@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>ShopEase</h1><p>Simple online shopping demo</p></header>
+    <main>
+        <section class="box">
+            <h2>Featured Product</h2>
+            <img src="shopping.jpg" alt="Online shopping interface" class="product-photo">
+            <h3 id="productName">Wireless Headphones</h3>
+            <p>Price: ₹1,499</p>
+            <button id="changeButton">Change Product Name</button>
+            <button id="colorButton">Change Background</button>
+            <p id="message"></p>
+        </section>
+
+        <section class="box">
+            <h2>Quick Product Search</h2>
+            <input type="text" id="searchInput" placeholder="Type a product name">
+            <button id="searchButton">Search</button>
+            <p id="searchResult"></p>
+        </section>
+
+        <section class="box">
+            <h2>Shopping List</h2>
+            <input type="text" id="newItem" placeholder="Enter product">
+            <button id="addButton">Add Product</button>
+            <ul id="productList">
+                <li>Headphones <button class="removeButton">Remove</button></li>
+                <li>Keyboard <button class="removeButton">Remove</button></li>
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

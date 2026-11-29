@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderGo Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>WanderGo Travels</h1>
+        <nav><a href="#packages">Packages</a><a href="#preferences">Preferences</a></nav>
+    </header>
+    <main>
+        <section class="hero">
+            <img src="travel.jpg" alt="Travel destination landscape">
+            <div><h2>Explore New Places</h2><p id="offer">Loading today's offer...</p></div>
+        </section>
+
+        <section class="panel">
+            <h2>Travel Packages</h2>
+            <p id="loading">Loading packages...</p>
+            <div id="packageList" class="cards"></div>
+            <button id="reloadButton">Load Packages Again</button>
+        </section>
+
+        <section class="panel" id="preferences">
+            <h2>Your Preferences</h2>
+            <label for="destination">Favourite destination</label>
+            <select id="destination">
+                <option value="">Choose a destination</option>
+                <option>Goa</option><option>Manali</option><option>Jaipur</option>
+            </select>
+            <label for="theme">Choose theme</label>
+            <select id="theme"><option value="light">Light</option><option value="dark">Dark</option></select>
+            <button id="saveButton">Save Preferences</button>
+            <p id="savedMessage"></p>
+            <p id="sessionMessage"></p>
+        </section>
+    </main>
+    <footer>WanderGo Travels</footer>
+    <script src="script.js"></script>
+</body>
+</html>

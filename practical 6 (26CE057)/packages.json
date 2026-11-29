@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Goa Beach Holiday",
+        "description": "Enjoy beaches and local food for 3 days.",
+        "price": 7999
+    },
+    {
+        "name": "Manali Mountain Trip",
+        "description": "Explore mountains and snow for 5 days.",
+        "price": 12999
+    },
+    {
+        "name": "Jaipur Heritage Tour",
+        "description": "Visit forts, palaces and markets for 2 days.",
+        "price": 5999
+    }
+]
